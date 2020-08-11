@@ -1,4 +1,4 @@
-# Welcome to the Multi_OTSU_Segmentation wiki!
+# Welcome to the Multi-OTSU Segmentation wiki!
 
 ## User Installation:
 
