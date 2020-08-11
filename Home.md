@@ -2,7 +2,7 @@
 
 ## User Installation:
 
-1. Download [Multi-OTSU Segmentation](files/Multi_OTSU_Segmentation-0.1.0-SNAPSHOT.jar "Multi_OTSU_Segmentation-0.1.0-SNAPSHOT.jar")
+1. Download [Multi-OTSU Segmentation](files/Multi_OTSU_Segmentation-0.1.0.jar "Multi_OTSU_Segmentation-0.1.0.jar").
 
 2. Move the downloaded JAR to your ImageJ plugins/ directory.
 
