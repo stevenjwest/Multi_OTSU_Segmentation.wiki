@@ -9,3 +9,24 @@
 3. Start ImageJ: The plugin can be found under `Plugins > Multi-OTSU Segmentation > Multi-OTSU Segmentation`
 
 
+## Usage Guide
+
+
+The plugin presents an initial dialog, where the `numLevels`, `Background Selection`, and `stack` options can be set:
+
+[[images/01-multi-otsu-seg-initial-dialog.jpg]]
+
+* numLevels: Select the number of LEVELS or classes/groups that the multi-OTSU algorithm with use when sorting all pixels into groups.
+
+* Background Selection:  Select the LEVEL up to which the pixels will be considered background pixels.  All pixels in levels above this value will be considered segmented pixels.
+
+    + This value should not be at or above the numLevels value - otherwise ALL pixels will be assigned to background.
+
+* stack: Check this box to run the algorithm on the stack histogram.  If unchecked, each slice in a stack is processed separately.
+
+
+Example: Blobs
+
+[[images/02-blobs_mo-3-1_3-0.jpg]]
+
+*Here, the original blobs image (left) is segmented using numLevels 3, and Background selection of 1 (middle), or 0 (right).*
