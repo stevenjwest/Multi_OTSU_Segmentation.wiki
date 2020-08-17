@@ -30,3 +30,7 @@ Example: Blobs
 [[images/02-blobs_mo-3-1_3-0.jpg]]
 
 *Here, the original blobs image (left) is segmented using numLevels 3, and Background selection of 1 (middle), or 0 (right).*
+
+See the original plugin for more detailed description:
+
+https://imagej.net/Multi_Otsu_Threshold
