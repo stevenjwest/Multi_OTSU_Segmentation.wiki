@@ -18,8 +18,6 @@ The plugin presents an initial dialog, where the `numLevels`, `Background Select
   <img width="230" height="200" src="images/01-multi-otsu-seg-initial-dialog.jpg">
 </p>
 
-[[images/03-multi-otsu-seg-initial-dialog-spaced.jpg]]
-
 * `numLevels`: Select the number of LEVELS or classes/groups that the multi-OTSU algorithm with use when sorting all pixels into groups.
 
 * `Background Selection`:  Select the LEVEL up to which the pixels will be considered background pixels.  All pixels in levels above this value will be considered segmented pixels.
@@ -31,7 +29,9 @@ The plugin presents an initial dialog, where the `numLevels`, `Background Select
 
 Example: Blobs
 
-[[images/02-blobs_mo-3-1_3-0.jpg]]
+<p align="center">
+  <img width="768" height="254" src="images/02-blobs_mo-3-1_3-0.jpg">
+</p>
 
 *Here, the original blobs image (left) is segmented using numLevels 3, and Background selection of 1 (middle), or 0 (right).*
 
