@@ -15,7 +15,7 @@
 The plugin presents an initial dialog, where the `numLevels`, `Background Selection`, and `stack` options can be set:
 
 <p align="center">
-  <img width="460" height="300" src="images/01-multi-otsu-seg-initial-dialog.jpg">
+  <img width="230" height="200" src="images/01-multi-otsu-seg-initial-dialog.jpg">
 </p>
 
 [[images/03-multi-otsu-seg-initial-dialog-spaced.jpg]]
