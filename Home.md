@@ -14,7 +14,7 @@
 
 The plugin presents an initial dialog, where the `numLevels`, `Background Selection`, and `stack` options can be set:
 
-[[images/01-multi-otsu-seg-initial-dialog.jpg]]
+[[images/03-multi-otsu-seg-initial-dialog-spaced.jpg]]
 
 * numLevels: Select the number of LEVELS or classes/groups that the multi-OTSU algorithm with use when sorting all pixels into groups.
 
