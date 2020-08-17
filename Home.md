@@ -16,13 +16,13 @@ The plugin presents an initial dialog, where the `numLevels`, `Background Select
 
 [[images/03-multi-otsu-seg-initial-dialog-spaced.jpg]]
 
-* numLevels: Select the number of LEVELS or classes/groups that the multi-OTSU algorithm with use when sorting all pixels into groups.
+* `numLevels`: Select the number of LEVELS or classes/groups that the multi-OTSU algorithm with use when sorting all pixels into groups.
 
-* Background Selection:  Select the LEVEL up to which the pixels will be considered background pixels.  All pixels in levels above this value will be considered segmented pixels.
+* `Background Selection`:  Select the LEVEL up to which the pixels will be considered background pixels.  All pixels in levels above this value will be considered segmented pixels.
 
     + This value should not be at or above the numLevels value - otherwise ALL pixels will be assigned to background.
 
-* stack: Check this box to run the algorithm on the stack histogram.  If unchecked, each slice in a stack is processed separately.
+* `stack`: Check this box to run the algorithm on the stack histogram.  If unchecked, each slice in a stack is processed separately.
 
 
 Example: Blobs
