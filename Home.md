@@ -26,6 +26,8 @@ The plugin presents an initial dialog, where the `numLevels`, `Background Select
 
 * `stack`: Check this box to run the algorithm on the stack histogram.  If unchecked, each slice in a stack is processed separately.
 
+* `log`: Check this box to log the segmentation points identified by the segmentation algorithm.  If unchecked, no log of data is made (default).
+
 
 **NOTE: This plugin will segment data based on the entire stack - it does not currently split and act on channels or frames separately.  The user/programmer must work in each channel/frame independently with this plugin for correct segmentation of each channel/frame.**
 
